@@ -1,6 +1,6 @@
 ---
 title: "Who Owns AI Risk Across the Enterprise?"
-date: 2026-12-02
+date: 2027-01-18
 description: "Who owns AI risk? A practical operating model for assigning accountability across boards, business teams, technology, risk and assurance functions at scale"
 tags: []
 author: "Resilient ROI"

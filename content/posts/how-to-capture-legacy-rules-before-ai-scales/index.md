@@ -1,6 +1,6 @@
 ---
 title: "How to Capture Legacy Rules Before AI Scales"
-date: 2026-11-20
+date: 2026-12-07
 description: "Learn how to capture legacy rules before AI delivery scales, protecting compliance, operational resilience and business value embedded in ageing systems."
 tags: []
 author: "Resilient ROI"

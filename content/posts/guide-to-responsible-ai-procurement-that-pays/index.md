@@ -1,6 +1,6 @@
 ---
 title: "Guide to Responsible AI Procurement That Pays"
-date: 2026-11-30
+date: 2027-01-11
 description: "Use this guide to responsible AI procurement to assess value, govern risk, protect legacy knowledge and build the operating capability for real returns."
 tags: []
 author: "Resilient ROI"

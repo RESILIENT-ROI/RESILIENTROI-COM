@@ -1,6 +1,6 @@
 ---
 title: "AI Centralisation Versus Federation Explained"
-date: 2026-11-28
+date: 2027-01-04
 description: "AI centralisation versus federation: choose an operating model that balances control, local delivery, risk ownership and measurable AI returns at scale."
 tags: []
 author: "Resilient ROI"

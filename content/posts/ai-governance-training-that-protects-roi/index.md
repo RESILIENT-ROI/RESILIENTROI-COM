@@ -1,6 +1,6 @@
 ---
 title: "AI Governance Training That Protects ROI"
-date: 2026-11-18
+date: 2026-11-30
 description: "AI governance training helps leaders set accountable controls, protect legacy knowledge and move AI initiatives from urgency to measurable returns safely."
 tags: []
 author: "Resilient ROI"

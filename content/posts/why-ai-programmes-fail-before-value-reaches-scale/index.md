@@ -1,6 +1,6 @@
 ---
 title: "Why AI Programmes Fail Before Value Reaches Scale"
-date: 2026-11-22
+date: 2026-12-14
 description: "Why AI programmes fail: weak operating models, lost knowledge and unmanaged architecture constraints prevent value, safety and scale at enterprise scale."
 tags: []
 author: "Resilient ROI"

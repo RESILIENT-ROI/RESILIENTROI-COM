@@ -1,6 +1,6 @@
 ---
 title: "AI Capability Roadmap Guide for Enterprise Value"
-date: 2026-11-26
+date: 2026-12-28
 description: "An AI capability roadmap guide for leaders who need faster delivery, sound governance and measurable returns from complex technology estates at scale."
 tags: []
 author: "Resilient ROI"

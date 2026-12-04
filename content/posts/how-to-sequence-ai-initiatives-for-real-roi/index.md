@@ -1,6 +1,6 @@
 ---
 title: "How to Sequence AI Initiatives for Real ROI"
-date: 2026-11-24
+date: 2026-12-21
 description: "Learn how to sequence AI initiatives around business value, governance and architecture, so early gains strengthen capability instead of creating risk."
 tags: []
 author: "Resilient ROI"

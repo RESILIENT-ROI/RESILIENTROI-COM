@@ -1,6 +1,6 @@
 ---
 title: "AI Transformation Consultancy That Delivers ROI"
-date: 2026-11-17
+date: 2026-11-23
 description: "AI transformation consultancy aligns people, governance and architecture so established organisations turn AI investment into measurable, durable returns."
 tags: []
 author: "Resilient ROI"
