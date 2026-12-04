@@ -90,6 +90,11 @@ copyright = '&copy; Resilient ROI Ltd. | Luton, UK'
       name = 'What We Do'
       url = '#projects'
       newPage = false
+    [params.hero.button2]
+      enable = true
+      name = 'Posts'
+      url = '/posts/'
+      newPage = false
     [params.hero.bottomImage]
       enable = false
 
