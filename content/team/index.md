@@ -4,20 +4,8 @@ description: "Resilient ROI leadership."
 layout: "team"
 version: 0.1
 members:
-  - name: "Mahmudul Hoque"
-    role: "CEO"
-    email: "muh@resilientroi.com"
-    bio: |
-      Executive Director and engineering lead at J.P. Morgan since 2018. Before that, Executive Director at Goldman Sachs (2010–2018), and seven years at Bloomberg leading the mobile engineering behind Bloomberg's apps for BlackBerry, iPhone and Nokia.
-
-      Over 25 years building and leading software engineering teams across investment banking and financial markets — J.P. Morgan, Goldman Sachs, Bloomberg, Credit Suisse First Boston, Barclays Capital — in the UK, India and USA.
-
-      My focus: building diverse, collaborative engineering teams; designing scalable, resilient platforms for enterprise needs; and hands-on development across Java, C#, and web and mobile applications.
-
-      Outside work, I mentor early-career engineers and stay active running and kite surfing.
-    image: "assets/muh-disk.jpeg"
   - name: "Dusan Jovanovic"
-    role: "CTO"
+    role: "Interim CTO"
     email: "dbj@resilientroi.com"
     bio: |
       Author of a hand-built AI operating model — not a framework borrowed off the shelf.
@@ -32,4 +20,16 @@ members:
 
       My work is about feasibility. Every organisation produces information in volumes no one person can hold. Architectural Expertise is how I distill quality — deciding what matters, discarding the rest, and governing the loop so it stays firmly that way.
     image: "dbj.png"
+  - name: "Mahmudul Hoque"
+    role: "Part Time Contributor"
+    email: "muh@resilientroi.com"
+    bio: |
+      Executive Director and engineering lead at J.P. Morgan since 2018. Before that, Executive Director at Goldman Sachs (2010–2018), and seven years at Bloomberg leading the mobile engineering behind Bloomberg's apps for BlackBerry, iPhone and Nokia.
+
+      Over 25 years building and leading software engineering teams across investment banking and financial markets — J.P. Morgan, Goldman Sachs, Bloomberg, Credit Suisse First Boston, Barclays Capital — in the UK, India and USA.
+
+      My focus: building diverse, collaborative engineering teams; designing scalable, resilient platforms for enterprise needs; and hands-on development across Java, C#, and web and mobile applications.
+
+      Outside work, I mentor early-career engineers and stay active running and kite surfing.
+    image: "assets/muh-disk.jpeg"
 ---
