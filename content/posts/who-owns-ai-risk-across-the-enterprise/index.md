@@ -4,12 +4,10 @@ date: 2026-12-02
 description: "Who owns AI risk? A practical operating model for assigning accountability across boards, business teams, technology, risk and assurance functions at scale"
 tags: []
 author: "Resilient ROI"
+image: "/posts/who-owns-ai-risk-across-the-enterprise/img-5fd3351493.webp"
 version: 0.1
 soro_guid: "4a042f86-2df0-4afa-8e1b-d1d7e6be8d0b"
 ---
-
-![Who Owns AI Risk Across the Enterprise?](img-5fd3351493.webp)
-
 
 A customer\-facing AI assistant gives a plausible but incorrect answer about a regulated product. The model provider is blamed, technology is asked to fix it, legal is asked whether disclosure wording is sufficient, and the business unit insists it needed to launch quickly. This is the point at which the real question becomes unavoidable: **who owns AI risk**?
 

@@ -4,12 +4,10 @@ date: 2026-11-30
 description: "Use this guide to responsible AI procurement to assess value, govern risk, protect legacy knowledge and build the operating capability for real returns."
 tags: []
 author: "Resilient ROI"
+image: "/posts/guide-to-responsible-ai-procurement-that-pays/img-1612b1fbf8.webp"
 version: 0.1
 soro_guid: "74468136-82ca-4db8-b650-4f5111664ee0"
 ---
-
-![Guide to Responsible AI Procurement That Pays](img-1612b1fbf8.webp)
-
 
 A procurement decision can commit an organisation to far more than a software licence. It can determine where sensitive data travels, whether critical decisions remain explainable, how much internal knowledge is retained, and whether an AI initiative produces measurable value or an expensive dependency. This guide to responsible AI procurement is for leaders who need to move at AI speed without purchasing risk faster than their organisation can manage it.
 

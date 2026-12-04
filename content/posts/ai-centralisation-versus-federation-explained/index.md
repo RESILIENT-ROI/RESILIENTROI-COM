@@ -4,12 +4,10 @@ date: 2026-11-28
 description: "AI centralisation versus federation: choose an operating model that balances control, local delivery, risk ownership and measurable AI returns at scale."
 tags: []
 author: "Resilient ROI"
+image: "/posts/ai-centralisation-versus-federation-explained/img-f6b2fa9093.webp"
 version: 0.1
 soro_guid: "07a0b851-65eb-4fdd-aaeb-a5a77912b50e"
 ---
-
-![AI Centralisation Versus Federation Explained](img-f6b2fa9093.webp)
-
 
 A central AI team can approve every use case and still fail to create value. A federated model can put capability close to the business and still create unmanaged risk. AI centralisation versus federation is therefore not a technology choice. It is an operating\-model decision about where authority sits, how knowledge moves, and who is accountable when an AI\-enabled product affects customers, employees, regulators or profit.
 
