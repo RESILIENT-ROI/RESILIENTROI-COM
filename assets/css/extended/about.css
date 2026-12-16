@@ -3,6 +3,20 @@
     max-width: 100%;
 }
 
+/* Theme's #about ul is sized for short skills tags (max 200px/column);
+   our DBJ Method bullets are full sentences, so give them the full width. */
+#about .content ul {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.5rem 2rem;
+    overflow: visible;
+}
+
+@media (max-width: 767px) {
+    #about .content ul {
+        grid-template-columns: 1fr;
+    }
+}
+
 #hero#hero {
     min-height: auto;
 }

@@ -19,7 +19,7 @@ copyright = '&copy; Resilient ROI Ltd. | Luton, UK'
 [[menu.main]]
   name = 'Posts'
   url = '/posts/'
-  weight = 0
+  weight = -2
 
 [[menu.main]]
   name = 'DBJ Method'
@@ -83,11 +83,11 @@ copyright = '&copy; Resilient ROI Ltd. | Luton, UK'
     intro = ' '
     title = 'Resilient ROI'
     subtitle = ''
-    content = '''Organisation maturity must precede AI maturity.<br>[info@resilientroi.com](mailto:info@resilientroi.com?subject=Coming%20from%20a%20web%20site)'''
+    content = '''Low Risk AI<br>[info@resilientroi.com](mailto:info@resilientroi.com?subject=Coming%20from%20a%20web%20site)'''
     image = '/lady_architect_whiteboard.png'
     [params.hero.button]
       enable = true
-      name = 'What We Do'
+      name = 'Work'
       url = '#projects'
       newPage = false
     [params.hero.button2]
@@ -108,10 +108,10 @@ copyright = '&copy; Resilient ROI Ltd. | Luton, UK'
         name = 'See the courses'
         link = '/knowledge/'
     [[params.projects.items]]
-      title = 'Hands-On Presence'
+      title = 'Presence'
       content = "We work alongside your own teams to set up, run and monitor a BPT instance (your business-product-tech operating loop), or a Product Factory of several (dedicated delivery pods), on your premises, using BPTAPP — our own tool for it, currently travelling on our own in-house BPT instance."
       [params.projects.items.featured]
-        name = 'See what we set up'
+        name = 'Projects'
         link = '/hands-on/'
   [params.contact]
     enable = true
@@ -128,10 +128,10 @@ copyright = '&copy; Resilient ROI Ltd. | Luton, UK'
       title = 'Recent Posts'
 
   [params.about]
-    enable = false
-    title = 'We Navigate'
+    enable = true
+    title = 'Organisation maturity must precede the AI'
     content = """
-The [DBJ Method](https://method.dbj.org/) is not the book of magic.
+[DBJ Method](https://method.dbj.org/) is decades of experience
 
 - **One shared vocabulary**: business, product and technology people speak one language. ([Taxonomy](https://method.dbj.org/taxonomy/index.html))
 - **Business declares, technology implements**: Products teams is balancing the race. Business initiates ; technology never surprises. ([Operating model](https://method.dbj.org/bpt/bpt_operating_model.html))
@@ -142,7 +142,7 @@ The [DBJ Method](https://method.dbj.org/) is not the book of magic.
 """
     [params.about.skills]
       enable = true
-      content='With us, no project floats outside the [BPT](https://method.dbj.org/bpt/index.html) loop.'
+      content='No project floating outside the [BPT](https://method.dbj.org/bpt/index.html) loop.'
 
   [params.terms]
     copyright = 'All rights reserved. Resilient ROI Ltd, UK.'
